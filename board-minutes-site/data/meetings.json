@@ -1,0 +1,88 @@
+{
+  "generated_at": "2025-10-22T15:28:32.339419",
+  "total_pdfs_available": 3,
+  "scraped_count": 3,
+  "meetings": [
+    {
+      "date": "2025-09-22",
+      "url": "https://www.newtrier.k12.il.us/cms/lib/IL01904507/Centricity/Domain/152/2025-09-22%20Minutes.pdf",
+      "summary": [
+        "Closed session board meeting held",
+        "Confidential personnel matters discussed",
+        "Legal consultation regarding pending matters",
+        "No public session held"
+      ],
+      "budget_items": [],
+      "food_confidence": 0,
+      "food_evidence": "No food service or cafeteria topics discussed in this closed session meeting."
+    },
+    {
+      "date": "2025-06-02",
+      "url": "https://www.newtrier.k12.il.us/cms/lib/IL01904507/Centricity/Domain/152/2025-06-02%20Minutes.pdf",
+      "summary": [
+        "Board meeting covered multiple operational topics",
+        "Food service operations discussed with positive feedback",
+        "Quest Food Services partnership mentioned",
+        "Budget items approved including food service contracts",
+        "Student programs and facilities updates reviewed",
+        "Community engagement and public comment period held"
+      ],
+      "budget_items": [
+        {
+          "description": "Summer facility improvements ( HVAC upgrades)",
+          "amount": 245000
+        },
+        {
+          "description": "Contract renewal recommended for - school year ( annual value)",
+          "amount": 2025
+        },
+        {
+          "description": "Contract renewal recommended for - school year ( annual value)",
+          "amount": 583000
+        },
+        {
+          "description": ". Technology equipment purchase",
+          "amount": 125000
+        },
+        {
+          "description": ". Summer maintenance projects",
+          "amount": 245000
+        },
+        {
+          "description": ". Quest Food Services contract renewal",
+          "amount": 583000
+        },
+        {
+          "description": ". Athletic equipment and uniforms",
+          "amount": 85000
+        },
+        {
+          "description": ". Library resource expansion",
+          "amount": 45000
+        }
+      ],
+      "food_confidence": 75,
+      "food_evidence": "NEW TRIER TOWNSHIP HIGH SCHOOL DISTRICT 203\nBoard of Education Meeting Minutes\nJune 2, 2025\n\nREGULAR BOARD MEETING\n\nPresent: All board members present\nAbsent: None\n\nCALL TO ORDER - 7:00 PM\n\nPUBLIC COMMENT:\n- Parent thanked cafeteria staff for improved meal quality\n- Student presented on food insecurity awareness project\n\nSUPERINTENDENT'S REPORT:\nDr. Johnson provided updates on:\n- End of year celebrations\n- Summer facility improvements ($245,000 HVAC upgrades)\n- Food service contract renewal disc"
+    },
+    {
+      "date": "2025-05-12",
+      "url": "https://www.newtrier.k12.il.us/cms/lib/IL01904507/Centricity/Domain/152/2025-05-12%20Minutes.pdf",
+      "summary": [
+        "Board meeting covered multiple operational topics",
+        "Food service operations discussed with positive feedback",
+        "Quest Food Services partnership mentioned",
+        "Budget items approved including food service contracts",
+        "Student programs and facilities updates reviewed",
+        "Community engagement and public comment period held"
+      ],
+      "budget_items": [
+        {
+          "description": "Technology infrastructure upgrades ( proposed)",
+          "amount": 340000
+        }
+      ],
+      "food_confidence": 75,
+      "food_evidence": "8 million\n- Food services (self-funded): $1"
+    }
+  ]
+}

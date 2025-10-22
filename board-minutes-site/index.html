@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Trier Board Minutes Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>New Trier Board Minutes Tracker</h1>
+            <p class="subtitle">Tracking school board meetings with focus on food service operations</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Statistics Dashboard -->
+        <section class="stats-dashboard">
+            <div class="stat-card">
+                <div class="stat-number" id="stat-total">0</div>
+                <div class="stat-label">Total Meetings</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="stat-food">0</div>
+                <div class="stat-label">Food Signals</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="stat-avg">0%</div>
+                <div class="stat-label">Avg Confidence</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="stat-displayed">0</div>
+                <div class="stat-label">Displayed</div>
+            </div>
+        </section>
+
+        <!-- Filter Controls -->
+        <section class="filters">
+            <div class="filter-group">
+                <label for="year-filter">Year:</label>
+                <select id="year-filter">
+                    <option value="all">All Years</option>
+                    <option value="2025">2025</option>
+                    <option value="2024">2024</option>
+                    <option value="2023">2023</option>
+                    <option value="2022">2022</option>
+                    <option value="2021">2021</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="search-box">Search:</label>
+                <input type="text" id="search-box" placeholder="Search meetings, budget items, evidence...">
+            </div>
+
+            <div class="filter-group checkbox-group">
+                <label>
+                    <input type="checkbox" id="food-only">
+                    Food Signals Only
+                </label>
+            </div>
+
+            <div class="filter-group slider-group">
+                <label for="confidence-slider">
+                    Min Confidence: <span id="confidence-value">0</span>%
+                </label>
+                <input type="range" id="confidence-slider" min="0" max="100" value="0">
+            </div>
+
+            <button id="reset-filters" class="btn-reset">Reset Filters</button>
+        </section>
+
+        <!-- Meeting Cards -->
+        <section id="meetings-container" class="meetings-grid">
+            <div class="loading">Loading meetings...</div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>New Trier Township High School District 203 | Board Minutes Tracker</p>
+            <p>Data generated: <span id="generated-date">—</span></p>
+            <p class="footer-note">
+                This tracker monitors board meeting minutes for food service signals,
+                including mentions of Quest Food Services, cafeteria operations, and related contracts.
+            </p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
